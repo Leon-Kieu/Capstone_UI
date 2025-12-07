@@ -1,0 +1,470 @@
+body {
+    overflow-x: hidden;
+    --tw-bg-opacity: 1;
+    background-color: rgb(250 250 250 / var(--tw-bg-opacity));
+    background-image: url(/image/body-bg.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    line-height: 1.625;
+    --tw-text-opacity: 1;
+    color: rgb(136 136 136 / var(--tw-text-opacity));
+}
+
+/* Header */
+.header {
+    position: sticky;
+    top: 0px;
+    z-index: 50;
+    --tw-bg-opacity: 1;
+    background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    transition-property: all;
+    transition-timing-function:
+        cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+    background-color: transparent;
+}
+
+.navbar {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1202px;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+}
+
+/* Banner */
+.relative {
+    position: relative;
+}
+
+.section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.row {
+    --bs-gutter-x: 2rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(var(--bs-gutter-y) * -1);
+    margin-right: calc(var(--bs-gutter-x) / -2);
+    margin-left: calc(var(--bs-gutter-x) / -2);
+}
+
+.items-center {
+    align-items: center;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Merriweather, sans-serif;
+    font-weight: 700;
+    line-height: 1.25;
+    --tw-text-opacity: 1;
+    color: rgb(34 34 34 / var(--tw-text-opacity));
+}
+
+.mt-6 {
+    margin-top: 1.5rem;
+}
+
+.w-full {
+    width: 100%;
+}
+
+img,
+video,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    vertical-align: middle;
+}
+
+img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+}
+
+/*  Key */
+.feature-item,
+.d-flex.flex-column {
+    border-radius: 16px;
+    background: #fff;
+    padding: 24px 28px;
+    box-shadow: 0px 15px 35px rgba(0,0,0,0.06);
+    transition: 0.2s;
+}
+
+.feature-item:hover,
+.d-flex.flex-column:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 25px 50px rgba(0,0,0,0.10);
+}
+
+.feature-icon {
+    font-size: 24px;
+    color: #ff4b7a;
+}
+
+.key-feature-grid {
+    row-gap: 32px !important; /* cho đẹp */
+}
+
+.services .tab-nav-item.active {
+    border-bottom-width: 0px;
+    background-color: rgb(254 96 25 / 0.4);
+    padding-top: 0.875rem;
+    padding-bottom: 0.875rem;
+    opacity: 1;
+}
+
+.services .tab-nav-item {
+    margin-bottom: 1rem;
+    display: flex;
+    border-radius: 0.25rem;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    --tw-text-opacity: 1;
+    color: rgb(34 34 34 / var(--tw-text-opacity));
+    opacity: 1;
+}
+.tab-nav-item {
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    opacity: 0.8;
+}
+.mr-3 {
+    margin-right: 0.75rem;
+}
+
+ul li img {
+    width: 22px;
+    height: 22px;
+}
+
+ul li span {
+    font-size: 16px;
+    color: #555;   /* giống bản gốc */
+}
+/* Video section */
+
+/* Video wrapper to control clipping */
+.video-wrapper {
+    overflow: hidden;
+}
+
+/* Fade effect */
+.video-thumb {
+    transition: opacity 0.5s ease;
+}
+
+.video-thumb.fade-out {
+    opacity: 0;
+}
+
+/* PLAY BUTTON UI */
+/* Nút play */
+.video-play-btn {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #ff6b00;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.play-icon {
+    width: 28px;
+}
+
+/* HIỆU ỨNG BÓNG MỜ "CHẠY CHẠY" PHÍA SAU */
+.play-pulse::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: rgba(255, 107, 0, 0.35); /* bóng cam mờ */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: pulseAnim 1.6s ease-out infinite;
+    z-index: -1;
+}
+
+/* Animation lan rộng */
+@keyframes pulseAnim {
+    0% {
+        transform: translate(-50%, -50%) scale(0.6);
+        opacity: 0.6;
+    }
+    70% {
+        transform: translate(-50%, -50%) scale(1.35);
+        opacity: 0.15;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1.7);
+        opacity: 0;
+    }
+}
+
+/* Our customers */
+/* Card */
+.testimonial-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 50px 25px 30px;   /* giảm chiều cao tổng */
+    min-height: 260px;         /* card thấp lại */
+    text-align: center;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0,0,0,.06);
+    overflow: visible !important;
+}
+
+/* Avatar gradient border */
+.testimonial-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #ff7a1a;
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+}
+
+.testimonial-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonial-rating {
+    color: #ff7a1a;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+
+/* Dots */
+#testimonialCarousel .carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #d0d0d0;
+}
+
+#testimonialCarousel .carousel-indicators .active {
+    background-color: #ff7a1a;
+}
+.carousel-indicators {
+    position: relative !important;
+    margin-top: 20px !important;
+}
+
+.carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #d0d0d0 !important;
+}
+
+.carousel-indicators .active {
+    background-color: #ff7a1a !important;
+}
+
+.swiper,
+.swiper-wrapper,
+.swiper-slide,
+.carousel-inner,
+.carousel-item {
+    overflow: visible !important;
+}
+.testimonial-avatar {
+    z-index: 999 !important;
+    position: absolute;
+}
+/* -------- PAGINATION – đưa xuống dưới -------- */
+.swiper-pagination {
+    position: relative !important;
+    margin-top: 25px !important; /* đẩy pagination xuống dưới */
+}
+
+/* Chấm phân trang */
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: #d0d0d0;
+    opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+    background: #ff7a1a !important;
+}
+
+/* -------- NGĂN CẮT AVATAR -------- */
+.swiper,
+.swiper-wrapper,
+.swiper-slide {
+    overflow: visible !important;
+    
+}/* -------- PAGINATION – đưa xuống dưới -------- */
+.swiper-pagination {
+    position: relative !important;
+    margin-top: 25px !important; /* đẩy pagination xuống dưới */
+}
+
+/* Chấm phân trang */
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: #d0d0d0;
+    opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+    background: #ff7a1a !important;
+}
+
+
+/* Helping teams */
+.gradient-box {
+    background: linear-gradient(135deg, #ff6aa2, #ffb650);
+    
+    /* Bo góc theo UI mẫu */
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    
+    border-bottom-left-radius: 120px;
+    border-bottom-right-radius: 120px;
+
+    padding: 80px 50px;
+}
+.gradient-box p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+.gradient-box h2 {
+    font-weight: 700;
+    color: #fff;
+}
+
+
+
+/* Footer */
+.footer {
+    background: #f8f8f8;
+}
+
+.footer-link {
+    color: #6c757d;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #000;
+}
+
+.social-icon {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #f0f0f0;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.social-icon:hover {
+    background: #ff8f4c;
+    color: white;
+}
+
+
+
+
+
+.gradient-bg {
+    background: linear-gradient(135deg, #ff9a3e, #ff4d79);
+    color: #fff;
+    border-radius: 30px;
+}
+
+.hero-img {
+    max-width: 480px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    height: 100%;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.testimonial-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.footer {
+    background: #f1f1f1;
+    padding: 50px 0;
+    margin-top: 50px;
+}
+
+.btn-white {
+    min-width: 150px;
+    border-radius: 50px;
+    --tw-border-opacity: 1;
+    border-color: rgb(255 255 255 / var(--tw-border-opacity));
+    --tw-bg-opacity: 1;
+    background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+    text-align: center;
+    text-transform: capitalize;
+    --tw-text-opacity: 1;
+    color: rgb(34 34 34 / var(--tw-text-opacity));
+    --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+    box-shadow: 0px 15px 34px rgba(0, 0, 0, 0.1);
+}

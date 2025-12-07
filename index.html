@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pinwheel – Bootstrap Version</title>
+
+    <!-- BOOTSTRAP 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    <link rel="stylesheet" href="/Css/Style.css" class="css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-4 text-warning" href="/">
+                    <img src="/image/logo.svg" alt="logo" style="height:36px;">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">How It Works</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                    </ul>
+
+                    <div class="ms-lg-auto">
+                        <a class="btn btn-white text-black px-4" href="#">Sign Up Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ======================= Banner ======================= -->
+    <section class="section banner relative">
+        <div class="container">
+            <div class="row items-center">
+                <div class="col-lg-6">
+                    <h1 class="fw-bold display-5">Scale design & dev operations with Avocode Enterprise</h1>
+                    <p class="mt-6">
+                        A fully integrated suite of authentication & authoring products, Stytch’s platform removes the
+                        headache of…
+                    </p>
+                    <a class="btn btn-white px-4 py-2 mt-2">Download The Theme</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img class="w-full object-contain" src="/image/banner-img.png" class="hero-img" />
+                </div>
+            </div>
+        </div>
+        <img class="position-absolute w-100" style="top: -7rem; right: 0; z-index: -1; max-width: 30%;"
+            src="/image/banner-shape.svg">
+    </section>
+
+    <!-- ======================= FEATURE KEY ======================= -->
+    <section class="section py-5 position-relative">
+        <!-- Background shape -->
+        <img src="/image/feature-shape.svg" class="position-absolute"
+            style="left: 0; top: 0; z-index: -1; transform: translateY(-50%);">
+
+        <div class="container">
+
+            <!-- Title Row -->
+            <div class="row justify-content-between text-center text-lg-start">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold">The Highlighting Part Of Our Solution</h2>
+                </div>
+                <div class="col-lg-5 mt-3 mt-lg-0">
+                    <p class="text-secondary">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Morbi egestas Werat viverra id et aliquet. vulputate egestas sollicitudin.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Feature Grid -->
+            <!-- Feature Grid -->
+            <div class="row key-feature-grid row-cols-2 row-cols-md-4 gx-4 gy-4 mt-5">
+
+                <!-- Item 1 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Live Caption</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-tv"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Smart Reply</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-paperclip"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Sound Amplifier</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-bell"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Gesture Navigation</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-cursor"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Dark Theme</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-lightbulb"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Privacy Controls</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-play-circle"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Location Controls</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="col">
+                    <div class="d-flex flex-column justify-content-between rounded-3 bg-white p-4 shadow-lg">
+                        <div>
+                            <h5 class="fw-bold mb-2">Security Updates</h5>
+                            <p class="text-secondary small mb-4">Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                        <div class="feature-icon">
+                            <i class="bi bi-lock"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================= SECTION 3 Dual Columns ======================= -->
+    <section class="section services">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Prevent failure from impacting your reputation</h2>
+                    <p class="text-secondary">
+                        Our platform helps you build secure onboarding authentication experiences that retain and engage
+                        your users.
+                    </p>
+
+                    <ul class="tab-nav mt-4 border-0" style="margin-left: -16px;">
+                        <li class="tab-nav-item active">
+                            <img class="me-3" src="/image/drop.svg" alt="">
+                            Habit building essential choose habit
+                        </li>
+                        <li class="tab-nav-item">
+                            <img class="me-3" src="/image/brain.svg" alt="">
+                            Start building with Habitify
+                        </li>
+                        <li class="tab-nav-item">
+                            <img class="me-3" src="/image/timer.svg" alt="">
+                            Start building with Habitify platform
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <img src="/image/sells-by-country.png" class="img-fluid rounded" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================= SECTION 4 Dual ======================= -->
+    <section class="section services">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 position-relative text-center">
+                    <img src="/image/collaboration.png" class="w-100" style="object-fit: contain;">
+
+                    <!-- Hình shape đặt dưới -->
+                    <img src="/image/shape.svg" class="position-absolute" style="
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: -1;
+         ">
+                </div>
+
+                <div class="mt-4 mt-lg-0 col-lg-5">
+                    <div class="text-container">
+
+                        <h2 class="fw-bold mb-3">
+                            Accept payments any country in this whole universe
+                        </h2>
+
+                        <p class="text-secondary mb-4">
+                            Donec sollicitudin molestie malesda. Donec sollitudin molestie malesuada.
+                            Mauris pellentesque nec, egestas non nisi. Cras ultricies ligula sed
+                        </p>
+
+                        <ul class="list-unstyled">
+
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/image/checkmark-circle.svg" class="me-2" alt="">
+                                <span>Supporting more than 110 country world</span>
+                            </li>
+
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/image/checkmark-circle.svg" class="me-2" alt="">
+                                <span>Open transaction with more than currencies</span>
+                            </li>
+
+                            <li class="d-flex align-items-center mb-3">
+                                <img src="/image/checkmark-circle.svg" class="me-2" alt="">
+                                <span>Customer service in 79 languages</span>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================= SECTION 5 Video ======================= -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center gx-5">
+
+                <!-- LEFT TEXT -->
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-3">Accountability that works for you</h2>
+
+                    <p class="text-secondary mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Morbi egestas Werat viverra id et aliquet. vulputate egestas sollicitudin .
+                    </p>
+
+                    <button class="btn btn-white rounded-pill px-4 py-2 shadow-sm">
+                        Know About Us
+                    </button>
+                </div>
+
+                <!-- RIGHT VIDEO AREA -->
+                <div class="col-lg-6">
+                    <div class="video-wrapper position-relative">
+
+                        <!-- Thumbnail -->
+                        <img id="video-thumb" src="/image/intro-thumbnail.png"
+                            class="img-fluid w-100 rounded-4 shadow video-thumb" alt="Video Thumbnail">
+
+                        <!-- Play Button -->
+                        <button id="play-btn"
+                            class="video-play-btn play-pulse position-absolute top-50 start-50 translate-middle">
+                            <img src="/image/play-icon.svg" class="play-icon" alt="">
+                        </button>
+
+                        <!-- Hidden YouTube Iframe -->
+                        <iframe id="video-frame"
+                            class="position-absolute top-0 start-0 w-100 h-100 rounded-4 shadow d-none" allowfullscreen
+                            allow="autoplay" src="">
+                        </iframe>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- ======================= Our customers ======================= -->
+<section class="py-5 position-relative">
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="row justify-content-between mb-5">
+            <div class="col-lg-6">
+                <h2 class="fw-bold">Our customers have nice<br>things to say about us</h2>
+            </div>
+
+            <div class="col-lg-4">
+                <p class="text-secondary">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                    Morbi egestas Werat viverra id et aliquet. vulputate egestas sollicitudin.
+                </p>
+            </div>
+        </div>
+
+        <!-- CAROUSEL -->
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <!-- SLIDES -->
+            <div class="carousel-inner">
+
+                <!-- SLIDE 1 -->
+                <div class="carousel-item active">
+                    <div class="row g-4">
+                        <!-- ITEM 1 -->
+                        <div class="col-lg-4">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <img src="/image/user-6.png">
+                                </div>
+                                <h5 class="fw-bold mt-4">Courtney Henry</h5>
+                                <p class="text-secondary small">microsoft corp</p>
+                                <p class="text-secondary small mb-3">
+                                    Our platform helps build secure onboarding authentica 
+                                    experiences & engage your users.
+                                </p>
+                                <div class="testimonial-rating">★ ★ ★ ★ ☆</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 2 -->
+                        <div class="col-lg-4">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <img src="/image/user-2.png">
+                                </div>
+                                <h5 class="fw-bold mt-4">Ronald Richards</h5>
+                                <p class="text-secondary small">meta limited</p>
+                                <p class="text-secondary small mb-3">
+                                    Our platform helps build secure onboarding authentica 
+                                    experiences & engage your users.
+                                </p>
+                                <div class="testimonial-rating">★ ★ ★ ★ ☆</div>
+                            </div>
+                        </div>
+
+                        <!-- ITEM 3 -->
+                        <div class="col-lg-4">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <img src="/image/user-2.png">
+                                </div>
+                                <h5 class="fw-bold mt-4">Bessie Cooper</h5>
+                                <p class="text-secondary small">apple inc ltd</p>
+                                <p class="text-secondary small mb-3">
+                                    Our platform helps build secure onboarding authentica 
+                                    experiences & engage your users.
+                                </p>
+                                <div class="testimonial-rating">★ ★ ★ ★ ☆</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="carousel-item">
+                    <div class="row g-4">
+
+                        <div class="col-lg-4">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <img src="/image/user-5.png">
+                                </div>
+                                <h5 class="fw-bold mt-4">Jacob Jones</h5>
+                                <p class="text-secondary small">spotify</p>
+                                <p class="text-secondary small mb-3">
+                                    Building powerful secure onboarding experiences.
+                                </p>
+                                <div class="testimonial-rating">★ ★ ★ ★ ★</div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <img src="/image/user-5.png">
+                                </div>
+                                <h5 class="fw-bold mt-4">Marvin McKinney</h5>
+                                <p class="text-secondary small">google inc</p>
+                                <p class="text-secondary small mb-3">
+                                    Helping teams create engaging onboarding experiences.
+                                </p>
+                                <div class="testimonial-rating">★ ★ ★ ★ ☆</div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <img src="/image/user-6.png">
+                                </div>
+                                <h5 class="fw-bold mt-4">Esther Howard</h5>
+                                <p class="text-secondary small">amazon</p>
+                                <p class="text-secondary small mb-3">
+                                    Secure & scalable onboarding for enterprise users.
+                                </p>
+                                <div class="testimonial-rating">★ ★ ★ ★ ☆</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- PAGINATION (ĐÃ ĐƯA RA NGOÀI, KHÔNG BỊ ĐÈ) -->
+            <div class="carousel-indicators mt-3">
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+    <!-- ======================= Helping teams ======================= -->
+<section class="py-5">
+    <div class="container">
+
+        <div class="gradient-box text-white py-5 px-5 px-lg-5">
+            <div class="row align-items-center">
+
+                <!-- LEFT -->
+                <div class="col-lg-7">
+                    <h2 class="fw-bold display-5 mb-4">
+                        Helping teams in the <br> world with focus
+                    </h2>
+
+                    <a class="btn btn-white rounded-pill px-4 py-2 fw-semibold">
+                        Download The Theme
+                    </a>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-lg-5 mt-4 mt-lg-0">
+                    <p class="mb-0 opacity-75">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+                        Morbi egestas Werat viverra id et aliquet. vulputate egestas sollicitudin.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- ======================= FOOTER ======================= -->
+<footer class="footer py-5">
+    <div class="container">
+        <div class="row gy-5">
+
+            <!-- Logo + Description -->
+            <div class="col-lg-3 col-md-6">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <img src="/image/logo.svg">
+                </div>
+                <p class="text-secondary small">
+                    Lorem ipsum dolor sit dmi amet, consectetur adipiscing. Cdo tellus,
+                    sed condimentum volutpat.
+                </p>
+            </div>
+
+            <!-- Socials -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold mb-3">Socials</h6>
+                <p class="text-secondary small">themefisher@gmail.com</p>
+
+                <div class="d-flex gap-3 mt-3">
+                    <span class="social-icon"><i class="bi bi-facebook"></i></span>
+                    <span class="social-icon"><i class="bi bi-twitter"></i></span>
+                    <span class="social-icon"><i class="bi bi-linkedin"></i></span>
+                    <span class="social-icon"><i class="bi bi-skype"></i></span>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold mb-3">Quick Links</h6>
+                <ul class="list-unstyled text-secondary small">
+                    <li class="mb-2"><a href="#" class="footer-link">About</a></li>
+                    <li class="mb-2"><a href="#" class="footer-link">Category</a></li>
+                    <li class="mb-2"><a href="#" class="footer-link">Testimonial</a></li>
+                    <li><a href="#" class="footer-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Location -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="fw-bold mb-3">Location & Contact</h6>
+                <p class="text-secondary small">
+                    2118 Thornridge Cir. Syracuse,<br>
+                    Connecticut 35624<br>
+                    (704) 555-0127
+                </p>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <hr class="my-4">
+
+        <!-- Bottom Text -->
+        <p class="text-center text-secondary small mb-0">
+            Designed And Developed by Themefisher
+        </p>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script>
+    document.getElementById("play-btn").addEventListener("click", function () {
+
+        let thumb = document.getElementById("video-thumb");
+        let iframe = document.getElementById("video-frame");
+
+        // Fade-out thumbnail
+        thumb.classList.add("fade-out");
+
+        // Show iframe after fade
+        setTimeout(() => {
+            iframe.classList.remove("d-none");
+            iframe.src = "https://www.youtube.com/embed/g3-VxLQO7do?autoplay=1";
+        }, 400); // should match fade duration
+    });
+</script>
+
+<script>
+var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 3,
+    spaceBetween: 40,
+    loop: true,
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+    breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1200: { slidesPerView: 3 }
+    }
+});
+</script>
+
+
+
+</html>
